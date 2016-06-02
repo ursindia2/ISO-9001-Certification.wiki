@@ -10,7 +10,7 @@ More emphasis on risk-based analysis is one more noticeable feature of the new v
 4) A new clause called Context of the firm is included in **ISO 9001:2015 version** for QMS. This clause entails the requirement for determining the relevant external & internal issues as well as, build, implement, maintain & improve the System of Quality Management continuously in compliance with the standard needs.
 5) Organizational risks and opportunities are addressed in various more reasonable manner.
 
-If you are an **ISO 2001:2008** certified company here are some handy tips for smooth transition for the new version:
+If you are an **ISO 9001:2008** certified company here are some handy tips for smooth transition for the new version:
 
 - Familiarizing with the recent document is the key since most the clauses are the same.
 - Provide adequate awareness & training for the concerned parties will improve efficiency and save time.
