@@ -9,10 +9,17 @@ The project requires the applicant to undertake a complete & detailed gap analys
 
 **ISO 9001 Standard** Quality Management System has the capability of providing several significant benefits, including:
 Changes in the way customer communication and product development are managed result in good customer relations.
+
 Improved Profitability - Gain improvement outcome from more productive employees, good firm, good suppliers, good infrastructure, and systematic regular improvement programs.
+
 Employees are more productive because the system establishes standards for hiring & training, needs employee involvement, and demands accountability.
+
 Documented procedures build good firm, which promotes consistency and reduces the number of mistakes.
+
 Qualification standard, auditing methods, and the use of performance measurements improves supplier performance.
+
 Controls and policies position on the management of the infrastructure including the buildings, machinery, tooling, software and hardware, and the common working conditions result in much more reliable and good working conditions.
+
+
 Corrective and preventive working schedule and other regular improvement processes provide a mechanism for preventing problems from reoccurring, finding and fixing problems before they occur, and developing new and better ways of doing things.
 
