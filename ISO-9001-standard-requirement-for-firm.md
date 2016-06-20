@@ -5,9 +5,9 @@ The **ISO 9001 standard** is most common implemented system in the world, which 
 **Why requirement for ISO 9001 Certification**<br>
 All these **ISO 9001 standards** can be externally certified through a Certification Body which means that your stakeholders and end user have the trust that the systems will be consistently maintained as long as you hold the certificate.
 As a business, you can then apply your certification not only to improve your business but also: 
-•	To promote your business as best in class
-•	To provide a simple way to demonstrate to your stakeholders your commitment to improvement
-•	To give trust to your supply chain by encourages your certification in your website, in tenders and quotations.
+* To promote your business as best in class
+* To provide a simple way to demonstrate to your stakeholders your commitment to improvement
+* To give trust to your supply chain by encourages your certification in your website, in tenders and quotations.
 
 
 Know the need what you want, you have been ISO registered to a number of years but when was the last time you are study the standard? Study the **ISO 9001 standard **in the days before the audit. To confirm that you know what you think the requirements are, and make the record about things that you are not clear on. Your lead auditor considers himself an expert on the standard, and I have yet to meet one that is not happy to share their opinions or translation of the standard.
