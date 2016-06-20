@@ -2,7 +2,7 @@
 
 The **ISO 9001 standard** is most common implemented system in the world, which drives a business to confirm the satisfy customer and improving the inner efficiency. The [ISO 9001 standard](http://www.ursindia.com/iso_9001.aspx) requires you to organize your firm such as a set of operation and support these operations with principles of key of customer focus, leadership, participation of people, analysis of data and developing the beneficial supplier relationships.
 
-**Why requirement for ISO 9001 Certification**
+**Why requirement for ISO 9001 Certification**<br>
 All these **ISO 9001 standards** can be externally certified through a Certification Body which means that your stakeholders and end user have the trust that the systems will be consistently maintained as long as you hold the certificate.
 As a business, you can then apply your certification not only to improve your business but also: 
 •	To promote your business as best in class
